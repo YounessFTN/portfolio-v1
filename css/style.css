@@ -1,0 +1,465 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+.body{
+    /* font-family: 'Barlow', sans-serif; */
+    font-family: 'League Spartan', sans-serif;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+
+}
+.body.white{
+    background-color: white;
+}
+iframe{
+    border: none;
+
+}
+html a{
+    text-decoration: none;
+    color: white;
+    font-size: 2em;
+    font-weight: 200;
+
+}
+header{
+    display: flex;
+    justify-content:space-between;
+    /* background-color: #F6F8F6; */
+    text-decoration: none;
+    padding: 15px 25px;
+    /* border: solid 2px white ; */
+    animation: fadeIn 2s ease-out forwards; 
+    position:fixed;
+    width: 97%;
+    background-color: rgb(0, 0, 0);
+    z-index: 9999;
+    box-shadow: black;
+    transition: all 1s;
+
+}
+a:hover{
+    color: #A6ABB1;
+    transition: all 0.3s;
+}
+a{
+    transition: all 0.3s;
+}
+select{
+    border: none;
+    background-color: black;
+    color: white;
+    padding: 2px;
+    font-size: 17px;
+}
+
+#logo{
+    font-weight: 500;
+}
+nav{
+    display: block;
+
+}
+nav a{
+    margin-left: 20px;
+}
+#contact-button{
+    padding: 10px;
+    background-color: aliceblue;
+    color: black;
+    border-radius: 30px ;
+    font-size: 20px;
+}
+.home{
+    padding-top: 70px;
+    text-align: center;
+    font-size: 70px;
+    text-transform: uppercase;
+    height: auto;
+    position: relative;
+    animation: fadeIn 1s ease-out forwards; 
+}
+.home h1{
+    z-index: 999;
+    animation: fadeIn 2s ease-out forwards; 
+}
+#me{
+    z-index: 1;
+    height: 10em;
+    filter: grayscale(100%);
+    transition: all 1s;
+    width: 100%;
+    animation: fadeIn 1s ease forwards; 
+
+
+}
+#me:hover{
+    filter: grayscale(0%);
+    transition: all 1s;
+
+
+
+}
+
+.skils{
+    font-size: 20px;
+    color: #A6ABB1;
+    margin-bottom: 70px;
+    margin: 25px;
+    padding: 0%;
+}
+.skils span{
+    margin-left: 10px;
+}
+#youness{
+    -webkit-text-stroke: 2px white;
+    color: transparent;
+}
+#developer{
+    -webkit-text-stroke: 2px white;
+    color: transparent;
+}
+
+#scroll{
+    writing-mode: vertical-rl;
+    font-size: 20px;
+    text-align: right; 
+
+}
+@keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(-30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  .presentation{
+    /*text-align:center;*/
+    font-size: 50px;
+    margin: 17%;
+    /* cursor: url('../assets/cursor.png') 0 0, auto; */
+    animation: fadeIn 1s ease-out forwards; 
+    line-height: 1.6em;
+    transition: all 1s;
+
+  }
+.about h2{
+    text-align: center;
+    font-size: 80px;
+
+}
+.about{
+    margin-bottom: 17%;
+}
+.about-me{
+    margin-top: 120px;
+    display: flex;
+    justify-content:center;
+    gap: 90px;
+    padding: 0% 16%;
+}
+#bouton{
+    display: flex;
+    justify-content:left;
+    gap: 15px;
+}
+#bouton p{
+    width: 17%;
+}
+
+.about-me img{
+    filter: grayscale(100%);
+    transition: all 0.6s;
+    width: 110%;
+}
+.about-me img:hover{
+    filter: grayscale(0%);
+    border-radius: 30px;
+    transform: scale(1.1);
+    transition: all 0.6s;
+}
+
+.intro h2{
+    font-size: 60px;
+    text-align: left;
+
+}
+.intro p{
+    font-size: 22px;
+    text-align: justify;
+    margin-top:40px ;
+    width: 90%;
+
+}
+.projects h2{
+    text-align: center;
+    font-size: 70px;
+    margin-bottom: 70px;
+}
+.projects{
+    justify-content:center;
+    margin-bottom: 17%;
+
+}
+#projects{
+    display: flex;
+    align-items: start;
+    margin-bottom: 90px;
+    width: 80%;
+    transition: all 1s;
+    /* flex-wrap: wrap; */
+}
+#texte-projects{
+    margin-top: 20px;
+    margin-left: 50px;
+    width: 90%;
+    font-size: 2em;
+    transition: all 1s;
+    text-align: justify;
+
+}
+/* .badge #texte-projects {
+    margin-left: 90px;
+
+} */
+#projects img{
+    width: 51%;
+    border-radius: 30px;
+}
+
+.the-projects{
+    display: flex;
+    flex-direction: column;
+    margin-left: 240px;
+    transition: all 1s;
+
+}
+
+.badge iframe{
+    width: 100%;
+    height:300px;
+    border-radius: 30px;
+
+}
+
+#texte-projects p{
+    margin-top: 20px;
+    font-size: 15px;
+    width: auto;
+}
+
+#linkedin-scanner a{
+    border-radius: 100px;
+    background-color: white;
+    color: black;
+    padding: 15px;
+    font-size: 18px;
+}
+
+
+
+.contact{
+    border-top: solid 1px white;
+    padding-top:20px ;
+}
+.contact h2{
+    text-align: center;
+    font-size: 40px;
+}
+.information-contact{
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-around;
+
+}
+#box ul{
+    margin-top: 10px
+
+}
+#box h5{
+font-size: 26px;
+}
+#box a{
+    font-size: 18px;
+    padding-top: 40px;
+}
+#box a:hover{
+color: #A6ABB1;
+}
+#box li{
+    padding-top: 20px;
+    list-style-type: none;
+
+}
+#c{
+    background-color: white;
+    color: black;
+    padding: 10px;
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+
+}
+.networks{
+    gap: 30px;
+}
+
+.cv h5{
+    margin-bottom: 20px;
+}
+@media (max-width:1230px){
+    #projects{
+        flex-wrap: wrap;
+        transition: all 1s;
+    }
+    #texte-projects{
+        margin-left: 0%;
+        transition: all 1s;
+
+    }
+    #projects{
+        width: 90%;
+        transition: all 1s;
+
+    }
+    #projects iframe{
+
+        width: 90%;
+    }
+    #projects img{
+        width: 90%;
+
+    }
+    .the-projects{
+        margin-left: 15%;
+        transition: all 1s;
+
+    }
+    .about-me{
+        flex-wrap: wrap;   
+    }
+    .about-me img {
+        width: 40%;
+        margin-left: 30%;
+    }
+    .intro p {
+        width: 100%;
+    }
+    .presentation{
+        font-size: 40px;
+        transition: all 1s;
+    }
+
+}
+@media (max-width:1000px){
+    header{
+        padding: 60px 20px;
+        font-size: 3em;
+    }
+    select{
+        font-size: 1.1em;
+
+    }
+    #contact-button{
+        font-size: 0.5em;
+        margin-right: 20px;
+    }
+    #me{
+        height: 10em;
+        padding-top: 30%;
+        padding-bottom: 30%;
+    }
+    .home{
+        font-size: 6em;
+    }
+    .home-0{
+        margin-top: 20%;
+    }
+    .presentation{
+        font-size: 3.3em;
+        margin-top: 40%;
+        margin-bottom: 70%;
+    }
+    .info-nav{
+        display: none;
+    }
+    #logo{
+        margin-left: 40px;
+    }
+    .projects h2{
+        font-size: 120px;
+        margin-bottom: 20%;
+    }
+    #texte-projects{
+        margin-bottom: 20%;
+
+    }
+    #texte-projects h3{
+        margin: 10% 0%;
+        font-size: 3em;
+    }
+    #texte-projects p{
+        font-size: 1em;
+        margin: 4% 0%;
+    }
+    .about h2{
+        font-size: 120px;
+        margin-bottom: 20%;
+    }
+    .about-me img{
+        width: 80%;
+        margin-left:10%;
+    }
+    .intro{
+        margin-bottom: 30%;
+    }
+    .intro p {
+        font-size: 2em;
+    }
+    #linkedin-scanner a{
+        font-size: 1.6em;
+    }
+    .contact h2{
+        font-size: 120px;
+        margin-top: 10% ;
+        margin-bottom: 20%;
+
+    }
+    #box {
+        margin-bottom: 10%;
+        margin-left: 3%;
+    }
+    #box h5{
+        font-size: 2.5em;
+        margin-bottom: 3%;
+
+    }
+    #box a {
+        font-size:1.7em;
+    }
+    #box p {
+        font-size:1.5em;
+    }
+    .information-contact{
+        display: inline;
+    }
+    #c{
+        font-size: 1.7em;
+    }
+    #fr-titre{
+        font-size: 80px;
+    }
+    .networks li{
+        font-size: 1.7em;
+
+    }
+    .cv a{
+        font-size: 9em;
+    }
+
+}
